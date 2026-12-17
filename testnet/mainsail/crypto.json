@@ -885,6 +885,10 @@
 			"validatorRegistrationFee": "250000000000000000000"
 		},
 		{
+			"height": 25810084,
+			"roundValidators": 53
+		},
+		{
 			"height": 25855083,
 			"reward": "2000000000000000000"
 		}
